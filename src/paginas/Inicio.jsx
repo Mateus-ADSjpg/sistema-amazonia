@@ -138,8 +138,8 @@ export default function Inicio() {
               >
                 <Foto src={u.capa} preencher tom={u.tema.principal} />
                 <span className="painel-unidade__veu" />
-                <Emblema className="emblema--foto painel-unidade__emblema" src={u.emblema} alt="" letra={u.nome[0]} cor={u.tema.claro} tamanho={96} />
                 <div className="painel-unidade__conteudo">
+                  <Emblema className="emblema--foto painel-unidade__emblema" src={u.emblema} alt="" letra={u.nome[0]} cor={u.tema.claro} tamanho={96} />
                   <h3 className="painel-unidade__nome">{u.nome}</h3>
                   <p className="painel-unidade__publico">
                     {u.publico}, {u.idade}

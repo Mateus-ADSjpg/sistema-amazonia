@@ -21,13 +21,15 @@ export const HISTORIA = {
   // Marcos que aparecem também na página inicial (pelo ano).
   naInicio: ['2002', '2010', '2019', '2026'],
   // Linha do tempo. Marco com "foto" vira um bloco grande; sem foto, vira
-  // uma nota curta sobre a linha.
+  // uma nota curta sobre a linha. "antiga: true" mostra a foto como cópia
+  // revelada (menor, com borda), que disfarça foto de baixa qualidade.
   marcos: [
     {
       ano: '2002',
       titulo: 'A fundação',
       texto: 'Vinte desbravadores e oito membros de diretoria na primeira reunião. Ainda em 2002 o clube foi apresentado à Prefeitura de Barueri, que cedeu a EMEF Maria Elisa Couto Challuppe para as reuniões de toda semana.',
       foto: '/fotos/historia/antigas/01-01.jpg',
+      antiga: true,
       legenda: 'Caminhada ao Pico Cruzeiro do Sul, 2002',
     },
     {
@@ -35,6 +37,7 @@ export const HISTORIA = {
       titulo: 'A primeira investidura',
       texto: 'Os primeiros desbravadores recebem suas classes. No mesmo ano, o clube volta do Campori Mais que Ouro com padrão Ouro.',
       foto: '/fotos/historia/antigas/06-00.jpg',
+      antiga: true,
       legenda: '1ª investidura, 2004',
     },
     { ano: '2005', titulo: 'Uma pausa', texto: 'O clube encerra suas atividades.' },
@@ -43,6 +46,7 @@ export const HISTORIA = {
       titulo: 'O recomeço',
       texto: 'A igreja convida Régis José dos Santos para reativar o clube. A primeira reunião, em 7 de fevereiro, tem cinco crianças. No Campori daquele mesmo ano, o Amazônia leva 54 pessoas.',
       foto: '/fotos/historia/recomeco.jpg',
+      antiga: true,
       legenda: 'O clube depois do recomeço',
     },
     {

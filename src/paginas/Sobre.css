@@ -28,9 +28,7 @@
 /* ---------- Linha do tempo ---------- */
 
 .sobre-linha {
-  background:
-    radial-gradient(50% 40% at 0% 30%, color-mix(in srgb, var(--mata) 16%, transparent), transparent 70%),
-    var(--noite-2);
+  background: var(--noite-2);
 }
 
 .linha-tempo {
@@ -88,8 +86,8 @@
   font-weight: 900;
   font-stretch: 125%;
   line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--ouro);
+  color: var(--ouro);
+  font-variant-numeric: tabular-nums;
 }
 
 .linha-tempo__texto h3 {
@@ -198,10 +196,7 @@
 
 .sobre-ideais {
   overflow: hidden;
-  background:
-    radial-gradient(60% 60% at 100% 100%, color-mix(in srgb, var(--mata) 30%, transparent), transparent 70%),
-    radial-gradient(50% 50% at 0% 0%, color-mix(in srgb, var(--ouro) 10%, transparent), transparent 70%),
-    var(--noite-2);
+  background: var(--noite-2);
 }
 
 .ideais {
@@ -214,14 +209,13 @@
   padding: clamp(24px, 3vw, 36px);
   border-radius: var(--raio);
   border: 1px solid var(--linha);
-  background: rgba(11, 13, 10, 0.55);
-  backdrop-filter: blur(6px);
+  background: var(--noite);
 }
 
 .ideal--voto {
   grid-column: span 2;
-  background: linear-gradient(135deg, color-mix(in srgb, var(--ouro) 22%, transparent), rgba(11, 13, 10, 0.55) 70%);
-  border-color: color-mix(in srgb, var(--ouro) 40%, transparent);
+  border-color: var(--ouro);
+  border-width: 2px;
 }
 
 .ideal--lei {
@@ -270,7 +264,7 @@
 }
 
 .ideal ol li::before {
-  content: counter(lei, decimal-leading-zero);
+  content: counter(lei) '.';
   font-size: 0.85rem;
   font-weight: 800;
   color: var(--ouro);
@@ -425,9 +419,7 @@
 /* ---------- Conquistas ---------- */
 
 .sobre-conquistas {
-  background:
-    radial-gradient(45% 50% at 100% 0%, color-mix(in srgb, var(--ouro) 9%, transparent), transparent 70%),
-    var(--noite-2);
+  background: var(--noite-2);
 }
 
 /* ---------- Diretoria atual com poucas pessoas ---------- */
@@ -477,4 +469,37 @@
   .diretoria-destaque__pessoa .foto {
     max-width: 280px;
   }
+}
+
+/* ---------- Foto antiga como cópia revelada ----------
+   Fotos de 2002 a 2010 são de baixa resolução: mostradas menores, com a
+   borda clara de papel fotográfico e um leve giro, como no álbum. */
+
+.copia {
+  justify-self: center;
+  width: min(100%, 440px);
+  padding: 10px 10px 12px;
+  background: #efe9dc;
+  border-radius: 3px;
+  box-shadow: 0 22px 40px -22px rgba(0, 0, 0, 0.9);
+  rotate: -1.8deg; /* "rotate" separado para não brigar com a animação de entrada */
+}
+
+.linha-tempo__item:nth-child(even) .copia {
+  rotate: 1.6deg;
+}
+
+.copia .foto {
+  border-radius: 1px !important;
+}
+
+.copia .foto img {
+  filter: sepia(0.12) saturate(0.95);
+}
+
+.sobre-intro__foto.copia figcaption,
+.linha-tempo__foto.copia figcaption {
+  margin-top: 10px;
+  color: #6a6352;
+  font-size: 0.85rem;
 }

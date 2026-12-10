@@ -40,8 +40,8 @@ export default function Sobre() {
       {/* ---------- Introdução ---------- */}
       <section className="secao">
         <div className="container sobre-intro">
-          <Revelar as="figure" efeito="esquerda" className="sobre-intro__foto">
-            <Foto src={HISTORIA.foto} alt={HISTORIA.legendaFoto} proporcao="vertical" />
+          <Revelar as="figure" efeito="esquerda" className="sobre-intro__foto copia">
+            <Foto src={HISTORIA.foto} alt={HISTORIA.legendaFoto} proporcao="4 / 3" />
             <figcaption>{HISTORIA.legendaFoto}</figcaption>
           </Revelar>
           <div>
@@ -91,7 +91,7 @@ export default function Sobre() {
             {HISTORIA.marcos.map((m, i) =>
               m.foto ? (
               <li key={m.ano} className="linha-tempo__item">
-                <Revelar as="figure" efeito={i % 2 ? 'direita' : 'esquerda'} className="linha-tempo__foto">
+                <Revelar as="figure" efeito={i % 2 ? 'direita' : 'esquerda'} className={m.antiga ? 'linha-tempo__foto copia' : 'linha-tempo__foto'}>
                   <Foto src={m.foto} alt={m.legenda || m.titulo} proporcao="horizontal" tom={i % 2 ? 'var(--ouro-escuro)' : 'var(--mata)'} />
                   {m.legenda && <figcaption>{m.legenda}</figcaption>}
                 </Revelar>

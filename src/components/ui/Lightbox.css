@@ -24,7 +24,7 @@
 .lightbox__contagem {
   font-weight: 700;
   font-stretch: 120%;
-  letter-spacing: 0.1em;
+  letter-spacing: 0;
   color: var(--texto-2);
 }
 

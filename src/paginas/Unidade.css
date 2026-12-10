@@ -30,9 +30,8 @@
   border-radius: 999px;
   font-weight: 600;
   font-size: 0.9rem;
-  background: color-mix(in srgb, var(--u1) 35%, rgba(11, 13, 10, 0.5));
+  background: color-mix(in srgb, var(--u1) 45%, var(--noite));
   border: 1px solid color-mix(in srgb, var(--u2) 55%, transparent);
-  backdrop-filter: blur(6px);
 }
 
 .unidade-faixa {
@@ -131,10 +130,8 @@
 
 .unidade-historia {
   overflow: hidden;
-  background:
-    radial-gradient(60% 60% at 100% 0%, color-mix(in srgb, var(--u1) 40%, transparent), transparent 70%),
-    radial-gradient(40% 50% at 0% 100%, color-mix(in srgb, var(--u2) 12%, transparent), transparent 70%),
-    var(--noite-2);
+  background: var(--noite-2);
+  border-top: 4px solid var(--u1);
 }
 
 .unidade-historia__grade {
@@ -151,9 +148,8 @@
 .identidade {
   padding: clamp(24px, 3vw, 36px);
   border-radius: var(--raio);
-  background: rgba(11, 13, 10, 0.6);
+  background: var(--noite);
   border: 1px solid var(--linha);
-  backdrop-filter: blur(8px);
 }
 
 .identidade__titulo {

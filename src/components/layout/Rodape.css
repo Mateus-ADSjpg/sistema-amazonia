@@ -1,7 +1,5 @@
 .rodape {
-  background:
-    radial-gradient(60% 80% at 0% 0%, color-mix(in srgb, var(--mata) 18%, transparent), transparent 70%),
-    var(--noite-2);
+  background: var(--noite-2);
   border-top: 1px solid var(--linha);
 }
 

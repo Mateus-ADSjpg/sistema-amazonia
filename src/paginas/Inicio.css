@@ -117,6 +117,7 @@
   text-decoration: none;
   isolation: isolate;
   transition: flex 0.8s var(--suave);
+  container-type: inline-size;
 }
 
 .painel-unidade .foto {
@@ -166,31 +167,37 @@
   color: var(--u2);
 }
 
-.painel-unidade__emblema {
+/* O emblema fica no alto e o texto embaixo, na mesma coluna:
+   se faltar altura, um empurra o outro em vez de ficar por cima. */
+.painel-unidade__conteudo {
   position: absolute;
-  top: 18%;
-  left: 50%;
-  --tamanho: clamp(96px, 10vw, 132px) !important;
-  transform: translateX(-50%);
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 24px;
+}
+
+.painel-unidade__emblema {
+  --tamanho: clamp(72px, 7vw, 104px) !important;
+  margin-bottom: auto;
   transition: transform 0.6s var(--suave);
+}
+
+/* distância mínima entre o emblema e o nome */
+.painel-unidade__emblema + * {
+  margin-top: 24px;
 }
 
 .painel-unidade:hover .painel-unidade__emblema,
 .painel-unidade:focus-visible .painel-unidade__emblema {
-  transform: translateX(-50%) rotate(-6deg) scale(1.06);
-}
-
-.painel-unidade__conteudo {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 24px;
+  transform: rotate(-6deg) scale(1.06);
 }
 
 .painel-unidade__nome {
-  /* cabe "YE'KWANA" inteiro mesmo com o painel fechado */
-  font-size: clamp(1.5rem, 2.1vw, 2.1rem);
+  /* o tamanho acompanha a largura do cartão (não a fonte do celular),
+     então "YE'KWANA" sempre cabe inteiro */
+  font-size: clamp(1rem, 10.5cqi, 2.1rem);
   font-stretch: 125%;
   text-transform: uppercase;
   line-height: 1;
@@ -290,7 +297,7 @@
   }
 
   .paineis-unidades:hover .painel-unidade:not(:hover) .painel-unidade__nome {
-    font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+    font-size: clamp(1rem, 9cqi, 1.6rem);
   }
 
   .paineis-unidades:hover .painel-unidade:not(:hover) .painel-unidade__cta {
@@ -317,8 +324,18 @@
 
   .painel-unidade {
     flex: 0 0 min(80vw, 340px);
-    height: 460px;
+    height: auto;
+    min-height: 460px;
     scroll-snap-align: start;
+  }
+
+  .painel-unidade__conteudo {
+    position: relative;
+    min-height: 460px;
+  }
+
+  .painel-unidade__emblema {
+    --tamanho: 72px !important;
   }
 
   .painel-unidade__detalhes {

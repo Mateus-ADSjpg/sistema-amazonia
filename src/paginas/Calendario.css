@@ -104,7 +104,7 @@
   border: 1px solid var(--linha);
   overflow: hidden;
   background:
-    radial-gradient(120% 130% at 100% 0%, color-mix(in srgb, var(--cor-tipo, var(--ouro)) 22%, transparent), transparent 62%),
+    linear-gradient(color-mix(in srgb, var(--cor-tipo, var(--ouro)) 10%, transparent), color-mix(in srgb, var(--cor-tipo, var(--ouro)) 10%, transparent) 62%),
     var(--noite-2);
   border-color: color-mix(in srgb, var(--cor-tipo, var(--ouro)) 32%, transparent);
 }
@@ -424,7 +424,7 @@
 .agenda-item--agora {
   border-color: color-mix(in srgb, var(--cor-tipo, var(--ouro)) 55%, transparent);
   background:
-    radial-gradient(100% 140% at 0% 50%, color-mix(in srgb, var(--cor-tipo, var(--ouro)) 14%, transparent), transparent 60%),
+    linear-gradient(color-mix(in srgb, var(--cor-tipo, var(--ouro)) 8%, transparent), color-mix(in srgb, var(--cor-tipo, var(--ouro)) 8%, transparent) 60%),
     var(--noite-2);
 }
 

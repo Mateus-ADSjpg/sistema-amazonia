@@ -55,7 +55,7 @@ export default function Lightbox({ fotos, indice, aoFechar, aoMudar, tom }) {
     >
       <div className="lightbox__topo">
         <span className="lightbox__contagem">
-          {String(indice + 1).padStart(2, '0')} / {String(total).padStart(2, '0')}
+          {indice + 1} de {total}
         </span>
         <button ref={botaoFechar} className="lightbox__botao" onClick={aoFechar} aria-label="Fechar">
           <Icone nome="fechar" />

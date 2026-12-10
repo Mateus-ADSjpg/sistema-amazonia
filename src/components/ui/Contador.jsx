@@ -25,7 +25,7 @@ export default function Contador({ valor, sufixo = '', duracao = 1800 }) {
 
   return (
     <span ref={ref}>
-      {String(atual).padStart(2, '0')}
+      {atual}
       {sufixo}
     </span>
   )

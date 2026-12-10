@@ -13,8 +13,7 @@
   padding: 10px 16px;
   border-radius: 999px;
   border: 1px solid var(--linha-forte);
-  background: rgba(11, 13, 10, 0.45);
-  backdrop-filter: blur(6px);
+  background: rgba(11, 13, 10, 0.78);
   font-weight: 600;
   text-decoration: none;
   transition: border-color 0.3s, color 0.3s;
