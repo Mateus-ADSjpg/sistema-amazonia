@@ -43,7 +43,7 @@ export default function Unidade() {
         tomApoio={u.tema.claro}
       >
         <div className="unidade-capa__extras">
-          <Emblema src={u.emblema} alt={`Emblema da unidade ${u.nome}`} letra={u.nome[0]} cor={u.tema.claro} tamanho={72} />
+          <Emblema className="emblema--foto" src={u.emblema} alt={`Emblema da unidade ${u.nome}`} letra={u.nome[0]} cor={u.tema.claro} tamanho={72} />
           <ul className="unidade-capa__valores">
             <li className="unidade-capa__publico">
               {u.publico}, {u.idade}

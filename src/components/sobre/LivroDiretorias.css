@@ -1,0 +1,134 @@
+.livro {
+  display: grid;
+  grid-template-columns: 1fr minmax(240px, 0.42fr);
+  grid-template-areas:
+    'abas abas'
+    'pagina regionais';
+  gap: 0 clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+
+.livro__abas {
+  grid-area: abas;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.livro__abas button {
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--linha-forte);
+  background: transparent;
+  color: var(--texto-2);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.livro__abas button:hover {
+  color: var(--texto);
+  border-color: var(--texto-3);
+}
+
+.livro__abas button[aria-selected='true'] {
+  background: var(--ouro);
+  border-color: var(--ouro);
+  color: var(--noite);
+}
+
+.livro__pagina {
+  grid-area: pagina;
+  padding: clamp(22px, 3vw, 36px);
+  border-radius: var(--raio);
+  background: #efe9dc;
+  color: #1e1c16;
+  animation: livro-virar 0.45s var(--suave);
+}
+
+@keyframes livro-virar {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+.livro__pagina h3 {
+  font-size: 1.3rem;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #1e1c16;
+}
+
+.livro__pagina dl {
+  margin: 0;
+}
+
+.livro__pagina dl > div {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.38fr) 1fr;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px dashed rgba(30, 28, 22, 0.25);
+}
+
+.livro__pagina dt {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #6a6352;
+}
+
+.livro__pagina dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.livro__regionais {
+  grid-area: regionais;
+  padding-top: 8px;
+}
+
+.livro__regionais h3 {
+  font-size: 1.1rem;
+  line-height: 1.3;
+}
+
+.livro__regionais ul {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 14px;
+}
+
+.livro__regionais li {
+  padding-left: 14px;
+  border-left: 3px solid var(--ouro);
+}
+
+.livro__regionais strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.livro__regionais span {
+  font-size: 0.875rem;
+  color: var(--texto-2);
+}
+
+@media (max-width: 800px) {
+  .livro {
+    grid-template-columns: 1fr;
+    grid-template-areas: 'abas' 'pagina' 'regionais';
+  }
+
+  .livro__regionais {
+    padding-top: 36px;
+  }
+
+  .livro__pagina dl > div {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}

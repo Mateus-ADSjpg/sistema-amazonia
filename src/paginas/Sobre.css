@@ -308,6 +308,173 @@
 
 /* ---------- Diretoria (carrossel) ---------- */
 
-.sobre-diretoria__dica {
+.sobre-dica {
   color: var(--texto-2);
+}
+
+.sobre-diretoria__antes {
+  margin-top: clamp(56px, 7vw, 96px);
+}
+
+.sobre-diretoria__subtitulo {
+  font-size: var(--titulo-m);
+  margin-bottom: clamp(20px, 3vw, 32px);
+}
+
+/* ---------- Legendas de foto ---------- */
+
+.sobre-intro__foto,
+.linha-tempo__foto {
+  margin: 0;
+}
+
+.sobre-intro__foto figcaption,
+.linha-tempo__foto figcaption {
+  margin-top: 10px;
+  font-size: 0.875rem;
+  color: var(--texto-3);
+}
+
+/* ---------- Citação do nome ---------- */
+
+.sobre-intro__citacao {
+  margin: 28px 0;
+  padding: 4px 0 4px clamp(18px, 2.4vw, 28px);
+  border-left: 4px solid var(--ouro);
+}
+
+.sobre-intro__citacao p {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  font-weight: 800;
+  font-stretch: 112%;
+  line-height: 1.1;
+  color: var(--ouro);
+}
+
+.sobre-intro__citacao cite {
+  display: block;
+  margin-top: 10px;
+  font-style: normal;
+  font-size: 0.875rem;
+  color: var(--texto-2);
+}
+
+/* ---------- Linha do tempo: marcos sem foto ---------- */
+
+.linha-tempo__nota {
+  position: relative;
+  display: grid;
+  justify-items: center;
+}
+
+.linha-tempo__nota .linha-tempo__ponto {
+  top: 0;
+  width: 14px;
+  height: 14px;
+  transform: translate(-50%, 0);
+  border-width: 3px;
+  box-shadow: none;
+}
+
+.linha-tempo__nota-texto {
+  position: relative;
+  width: min(440px, 100%);
+  margin-top: 26px;
+  padding: 18px 22px;
+  text-align: center;
+  border-radius: var(--raio-p);
+  border: 1px solid var(--linha-forte);
+  background: var(--noite);
+}
+
+.linha-tempo__ano-curto {
+  font-weight: 900;
+  font-stretch: 125%;
+  font-size: 1.4rem;
+  color: var(--ouro);
+}
+
+.linha-tempo__nota-texto h3 {
+  margin-top: 2px;
+  font-size: 1.1rem;
+}
+
+.linha-tempo__nota-texto p {
+  margin-top: 6px;
+  color: var(--texto-2);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 800px) {
+  .linha-tempo__nota {
+    justify-items: start;
+    padding-left: 44px;
+  }
+
+  .linha-tempo__nota .linha-tempo__ponto {
+    left: 11px;
+    top: 22px;
+  }
+
+  .linha-tempo__nota-texto {
+    margin-top: 0;
+    text-align: left;
+  }
+}
+
+/* ---------- Conquistas ---------- */
+
+.sobre-conquistas {
+  background:
+    radial-gradient(45% 50% at 100% 0%, color-mix(in srgb, var(--ouro) 9%, transparent), transparent 70%),
+    var(--noite-2);
+}
+
+/* ---------- Diretoria atual com poucas pessoas ---------- */
+
+.diretoria-destaque {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(24px, 4vw, 48px);
+}
+
+.diretoria-destaque__pessoa {
+  margin: 0;
+  display: grid;
+  grid-template-columns: clamp(140px, 22vw, 260px) auto;
+  align-items: end;
+  gap: clamp(18px, 3vw, 36px);
+}
+
+.diretoria-destaque__pessoa .foto {
+  border-radius: var(--raio);
+}
+
+.diretoria-destaque__pessoa figcaption {
+  padding-bottom: 8px;
+}
+
+.diretoria-destaque__pessoa strong {
+  display: block;
+  font-size: var(--titulo-m);
+  font-weight: 800;
+  font-stretch: 112%;
+  line-height: 1.1;
+}
+
+.diretoria-destaque__pessoa span {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700;
+  color: var(--ouro);
+}
+
+@media (max-width: 560px) {
+  .diretoria-destaque__pessoa {
+    grid-template-columns: 1fr;
+  }
+
+  .diretoria-destaque__pessoa .foto {
+    max-width: 280px;
+  }
 }

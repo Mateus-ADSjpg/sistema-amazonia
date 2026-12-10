@@ -26,3 +26,10 @@
   line-height: 1;
   background: radial-gradient(circle at 30% 25%, color-mix(in srgb, var(--cor-emblema) 25%, transparent), transparent 70%);
 }
+
+/* Emblema que é uma imagem quadrada com fundo (unidades): vira um selo redondo */
+.emblema--foto img {
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 2px var(--cor-emblema), 0 6px 18px -6px rgba(0, 0, 0, 0.7);
+}

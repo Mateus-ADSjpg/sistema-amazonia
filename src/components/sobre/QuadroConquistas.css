@@ -1,0 +1,194 @@
+/* Sul-Americano e União empilhados à esquerda; Associação (a lista longa) à direita */
+.conquistas {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  grid-template-rows: auto 1fr;
+  gap: clamp(40px, 5vw, 64px) clamp(28px, 5vw, 72px);
+  align-items: start;
+}
+
+.conquistas__grupo:last-child {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+.conquistas__grupo header {
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--ouro);
+}
+
+.conquistas__grupo h3 {
+  font-size: 1.25rem;
+}
+
+.conquistas__grupo header span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.875rem;
+  color: var(--texto-3);
+}
+
+.conquistas__grupo ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.conquistas__grupo li {
+  display: grid;
+  grid-template-columns: 3.2em 1fr auto;
+  align-items: baseline;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--linha);
+}
+
+.conquistas__ano {
+  font-weight: 800;
+  font-stretch: 115%;
+  color: var(--texto-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.conquistas__tema {
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.conquistas__tema small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--texto-3);
+}
+
+.conquistas__tema em {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 9px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-style: normal;
+  font-weight: 800;
+  color: var(--noite);
+  background: var(--coroa);
+}
+
+.conquistas__item--destaque .conquistas__ano {
+  color: var(--ouro);
+}
+
+/* Selo do padrão conquistado */
+.selo {
+  justify-self: end;
+  align-self: center;
+  white-space: nowrap;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  line-height: 1.2;
+  border: 1px solid var(--linha-forte);
+  color: var(--texto-2);
+}
+
+.selo--ouro {
+  color: #2a2003;
+  border-color: transparent;
+  background: linear-gradient(180deg, var(--ouro-claro), var(--ouro) 60%, #d9a90c);
+}
+
+.selo--prata {
+  color: #1d1f22;
+  border-color: transparent;
+  background: linear-gradient(180deg, #f1f3f5, #b9bec4);
+}
+
+.selo--bronze {
+  color: #2b1608;
+  border-color: transparent;
+  background: linear-gradient(180deg, #e7a874, #b06a36);
+}
+
+/* Ranking: uma régua de anos */
+.ranking {
+  margin-top: clamp(48px, 6vw, 72px);
+}
+
+.ranking h3 {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+}
+
+.ranking ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  border-top: 1px solid var(--linha-forte);
+}
+
+.ranking li {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  padding-top: 18px;
+}
+
+.ranking li::before {
+  content: '';
+  position: absolute;
+  top: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ouro);
+}
+
+.ranking .selo {
+  justify-self: center;
+  font-size: 0.72rem;
+  padding: 3px 7px;
+}
+
+.ranking li > span:last-child {
+  font-weight: 800;
+  font-stretch: 115%;
+  color: var(--texto-2);
+}
+
+@media (max-width: 1000px) {
+  .ranking ol {
+    grid-template-columns: repeat(5, 1fr);
+    row-gap: 28px;
+  }
+}
+
+@media (max-width: 760px) {
+  .conquistas {
+    grid-template-columns: 1fr;
+  }
+
+  .conquistas__grupo:last-child {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 640px) {
+
+  .ranking ol {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+  }
+
+  .ranking li {
+    flex: 0 0 84px;
+    scroll-snap-align: start;
+  }
+}

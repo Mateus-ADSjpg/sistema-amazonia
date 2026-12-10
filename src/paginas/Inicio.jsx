@@ -10,6 +10,7 @@ import { useTitulo } from '../hooks/useTitulo'
 import CapaCarrossel from '../components/inicio/CapaCarrossel'
 import Chamada from '../components/ui/Chamada'
 import Contador from '../components/ui/Contador'
+import Emblema from '../components/ui/Emblema'
 import FaixaCorrida from '../components/ui/FaixaCorrida'
 import Foto from '../components/ui/Foto'
 import GaleriaFotos from '../components/ui/GaleriaFotos'
@@ -137,6 +138,7 @@ export default function Inicio() {
               >
                 <Foto src={u.capa} preencher tom={u.tema.principal} />
                 <span className="painel-unidade__veu" />
+                <Emblema className="emblema--foto painel-unidade__emblema" src={u.emblema} alt="" letra={u.nome[0]} cor={u.tema.claro} tamanho={96} />
                 <div className="painel-unidade__conteudo">
                   <h3 className="painel-unidade__nome">{u.nome}</h3>
                   <p className="painel-unidade__publico">
@@ -182,7 +184,7 @@ export default function Inicio() {
           </div>
 
           <ol className="trilha">
-            {HISTORIA.marcos.slice(0, 4).map((m, i) => (
+            {HISTORIA.marcos.filter((m) => HISTORIA.naInicio.includes(m.ano)).map((m, i) => (
               <Revelar as="li" key={i} className="trilha__marco" atraso={i * 80}>
                 <span className="trilha__ano">{m.ano}</span>
                 <h3>{m.titulo}</h3>

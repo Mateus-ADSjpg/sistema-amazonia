@@ -30,3 +30,6 @@ dist-ssr
 .env.*
 !.env.example
 .claude/
+
+# Fotos originais (pesadas). O site usa as versões comprimidas em public/fotos
+/fotos/

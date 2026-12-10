@@ -10,7 +10,7 @@
 export const DESTAQUES = [
   {
     foto: '/fotos/clube/capa.jpg',
-    posicao: 'center 62%',
+    posicao: 'center 70%',
     chamada: 'Clube de Desbravadores',
     titulo: 'Amazônia',
     texto: 'Desenvolvendo caráter, liderança e amor pela natureza. Todos juntos por um só objetivo!',
@@ -20,16 +20,16 @@ export const DESTAQUES = [
     ],
   },
   {
-    foto: '/fotos/clube/capa.jpg',
-    posicao: '20% 75%',
+    foto: '/fotos/clube/capa-3.jpg',
+    posicao: 'center 60%',
     chamada: "Suruí, Suyá, Xavantes e Ye'kwana",
     titulo: 'Quatro tribos, um só clube',
     texto: 'Cada unidade tem suas cores, sua história e seu grito de guerra.',
     botoes: [{ texto: 'Conhecer as unidades', para: '/unidades' }],
   },
   {
-    foto: '/fotos/clube/capa.jpg',
-    posicao: '80% 70%',
+    foto: '/fotos/clube/capa-2.jpg',
+    posicao: 'center 35%',
     chamada: '#AmazôniaMeMove',
     titulo: 'Venha ser um desbravador',
     texto: 'Aventura, amizade e fé para crianças e adolescentes. Fale com a diretoria e venha conhecer uma reunião.',
@@ -53,9 +53,9 @@ export const QUEM_SOMOS = {
   ],
   // Três fotos para a colagem ao lado do texto.
   fotos: [
-    { src: '/fotos/clube/quem-somos-1.jpg', alt: 'Desbravadores do clube em atividade' },
-    { src: '/fotos/clube/quem-somos-2.jpg', alt: 'Acampamento do clube' },
-    { src: '/fotos/clube/quem-somos-3.jpg', alt: 'Cerimônia do clube' },
+    { src: '/fotos/clube/quem-somos-1.jpg', alt: 'Desbravador rastejando na lama numa prova de acampamento' },
+    { src: '/fotos/clube/quem-somos-2.jpg', alt: 'Fanfarra do clube desfilando na rua' },
+    { src: '/fotos/clube/quem-somos-3.jpg', alt: 'Desbravadores montando uma pioneiria de bambu' },
   ],
 }
 
@@ -63,7 +63,8 @@ export const QUEM_SOMOS = {
 export const NUMEROS = [
   { valor: 4, rotulo: 'Unidades' },
   { valor: 0, sufixo: '+', rotulo: 'Desbravadores' }, // PREENCHER
-  { valor: 0, rotulo: 'Anos de história' }, // PREENCHER
+  { valor: 2002, rotulo: 'Ano de fundação' },
+  { valor: 15, rotulo: 'Camporis' },
   { valor: 0, sufixo: '+', rotulo: 'Acampamentos' }, // PREENCHER
 ]
 

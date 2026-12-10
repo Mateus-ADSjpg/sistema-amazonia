@@ -41,13 +41,15 @@ export default function Unidades() {
               <Revelar efeito={i % 2 ? 'direita' : 'esquerda'} className="linha-unidade__imagem">
                 <Link to={`/unidades/${u.slug}`} tabIndex={-1} aria-hidden="true">
                   <Foto src={u.capa} alt="" proporcao="horizontal" tom={u.tema.principal} />
+                  {/* enquanto não há foto de capa, o emblema ocupa o espaço */}
+                  <Emblema className="emblema--foto linha-unidade__selo" src={u.emblema} alt="" letra={u.nome[0]} cor={u.tema.claro} tamanho={180} />
                   <span className="linha-unidade__faixa" />
                 </Link>
               </Revelar>
 
               <Revelar className="linha-unidade__texto" atraso={120}>
                 <div className="linha-unidade__topo">
-                  <Emblema src={u.emblema} alt={`Emblema da unidade ${u.nome}`} letra={u.nome[0]} cor={u.tema.claro} tamanho={56} />
+                  <Emblema className="emblema--foto" src={u.emblema} alt={`Emblema da unidade ${u.nome}`} letra={u.nome[0]} cor={u.tema.claro} tamanho={56} />
                   <span className="linha-unidade__numero">Inspirada no povo {u.povo}</span>
                 </div>
                 <h2 className="linha-unidade__nome">{u.nome}</h2>

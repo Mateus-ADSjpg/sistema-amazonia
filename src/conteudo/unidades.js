@@ -44,7 +44,7 @@ export const UNIDADES = [
     resumo: 'Identidade em branco e verde. Focada em bravura, superação e harmonia com a natureza.',
     grito: '(Grito de guerra)',
     capa: '/fotos/unidades/surui/capa.jpg',
-    emblema: '/fotos/unidades/surui/emblema.png',
+    emblema: '/fotos/unidades/surui/emblema.jpg',
     tribo: {
       titulo: 'O povo Paiter Suruí',
       paragrafos: ['(Texto sobre o povo Paiter Suruí)'],
@@ -77,7 +77,7 @@ export const UNIDADES = [
     resumo: 'Identidade em azul-marinho, com detalhes em amarelo e vermelho. Espírito de liderança e união.',
     grito: '(Grito de guerra)',
     capa: '/fotos/unidades/suya/capa.jpg',
-    emblema: '/fotos/unidades/suya/emblema.png',
+    emblema: '/fotos/unidades/suya/emblema.jpg',
     tribo: {
       titulo: 'O povo Suyá',
       paragrafos: ['(Texto sobre o povo Suyá, também chamado Kĩsêdjê)'],
@@ -109,7 +109,7 @@ export const UNIDADES = [
     resumo: 'Identidade preta com detalhes marcantes em vermelho. Força, energia e determinação.',
     grito: '(Grito de guerra)',
     capa: '/fotos/unidades/xavantes/capa.jpg',
-    emblema: '/fotos/unidades/xavantes/emblema.png',
+    emblema: '/fotos/unidades/xavantes/emblema.jpg',
     tribo: {
       titulo: 'O povo Xavante',
       paragrafos: ["(Texto sobre o povo Xavante, também chamado A'uwẽ)"],
@@ -142,7 +142,7 @@ export const UNIDADES = [
     resumo: 'Identidade roxa e lilás com detalhes em branco. Criatividade, foco e companheirismo.',
     grito: '(Grito de guerra)',
     capa: '/fotos/unidades/yekwana/capa.jpg',
-    emblema: '/fotos/unidades/yekwana/emblema.png',
+    emblema: '/fotos/unidades/yekwana/emblema.jpg',
     tribo: {
       titulo: "O povo Ye'kwana",
       paragrafos: ["(Texto sobre o povo Ye'kwana)"],

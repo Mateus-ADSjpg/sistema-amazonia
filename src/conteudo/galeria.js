@@ -23,17 +23,17 @@ export const ALBUNS = [
   {
     id: 'acampamentos',
     titulo: 'Acampamentos',
-    fotos: fotosDoAlbum('acampamentos', ['horizontal', 'vertical', 'quadrada', 'horizontal', 'vertical', 'horizontal']),
+    fotos: fotosDoAlbum('acampamentos', Array(6).fill('horizontal')),
   },
   {
     id: 'investiduras',
     titulo: 'Investiduras',
-    fotos: fotosDoAlbum('investiduras', ['vertical', 'horizontal', 'horizontal', 'quadrada']),
+    fotos: fotosDoAlbum('investiduras', Array(4).fill('horizontal')),
   },
   {
     id: 'eventos',
     titulo: 'Eventos',
-    fotos: fotosDoAlbum('eventos', ['quadrada', 'horizontal', 'vertical', 'horizontal', 'quadrada', 'vertical']),
+    fotos: fotosDoAlbum('eventos', Array(6).fill('horizontal')),
   },
 ]
 
